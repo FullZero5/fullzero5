@@ -4,7 +4,7 @@
 
 ## 👋 Hi, my name is Viktor
 
-**Кратко о себе:** разработчик, интересуюсь [направление]. Сейчас работаю над [проект/тема].
+**Кратко о себе:** разработчик.
 
 **Навыки:**  
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
