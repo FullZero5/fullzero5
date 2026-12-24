@@ -31,4 +31,4 @@
 
 ### 🏆 Trophies
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=fullzero5&theme=react&no-frame=false&no-bg=true&margin-w=4)
+![Trophies](https://stable-github-profile-trophy.vercel.app/?username=fullzero5&theme=react&no-frame=false&no-bg=true&margin-w=4)
